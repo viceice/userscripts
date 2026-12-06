@@ -36,7 +36,7 @@ jobs:
           yarn prettier:check
 
       - name: shellcheck
-        uses: reviewdog/action-shellcheck@b4ffc0b2a69f857f82b74d1310cd3e62e932f9f7 # v1.35
+        uses: reviewdog/action-shellcheck@39385a63cdff3dd57980aa2de7b02d88b9c5a2c8 # v1.36
         with:
           fail_on_error: true
           reporter: github-check
