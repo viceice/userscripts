@@ -297,7 +297,7 @@ __metadata:
     eslint: 8.57.1
     eslint-config-prettier: 8.10.2
     eslint-formatter-gha: 1.6.0
-    eslint-plugin-userscripts: 0.5.6
+    eslint-plugin-userscripts: 0.6.0
     husky: 8.0.3
     lint-staged: 13.3.0
     prettier: 2.8.8
@@ -629,14 +629,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-userscripts@npm:0.5.6":
-  version: 0.5.6
-  resolution: "eslint-plugin-userscripts@npm:0.5.6"
+"eslint-plugin-userscripts@npm:0.6.0":
+  version: 0.6.0
+  resolution: "eslint-plugin-userscripts@npm:0.6.0"
   dependencies:
     semver: ^7.3.8
   peerDependencies:
     eslint: ">=8.40.0 <11"
-  checksum: 221739b12cf9ddbdcd14d3e11c1984d527b41d146ec84908a5baaa992a3c90bfd51bd27fadcd3033f75eca76684661b32829c464171fbdcba3de0856cf9efd9f
+  peerDependenciesMeta:
+    eslint:
+      optional: true
+  checksum: 4be57cae5a1b10b45fc5d30f7a22543d0ca5616f355c630da06bead3190d4eccc0cf49d7036025d51053a72c9bb08cf27f9dd95be99b91bf2a481ac0154e49f3
   languageName: node
   linkType: hard
 
